@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>
+    (function(){try{var m=['log','debug','info','warn','error','table','trace','dir','group','groupEnd','time','timeEnd'];var n=function(){};if(window.console){for(var i=0;i<m.length;i++){try{window.console[m[i]]=n}catch(e){}}}}catch(e){}})();
+  </script>
+  <meta charset="UTF-8">
+  <title>daili - 全球极度纯净代理</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- 禁止缓存 -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <!-- 资源预连接 - 性能优化关键 -->
+  <link rel="preconnect" href="https://fonts.font.im" crossorigin>
+  <link rel="preconnect" href="https://sufe.848999.xyz">
+  <link rel="dns-prefetch" href="https://challenges.cloudflare.com">
+  <link rel="dns-prefetch" href="https://data.sufe.me">
+
+  <!-- ==================== 关键脚本 - 必须同步加载 ==================== -->
+  <!-- 1. 域名授权验证绕过补丁 - 必须第一个执行 -->
+  <script src="./domain-auth-bypass.js"></script>
+
+  <!-- 2. 登录状态保持补丁 - 必须在应用前执行 -->
+  <script src="./login-keeper.js"></script>
+
+  <!-- ==================== 页面资源 ==================== -->
+  <link rel="icon" type="image/svg+xml" href="./assets/sufe-favicon.svg">
+  <!-- JSON数据由应用动态加载，移除preload避免警告 -->
+
+  <!-- 字体加载优化 - 添加 display=swap -->
+  <link rel="stylesheet" href="https://fonts.font.im/css?family=Fredoka+One|Rubik:500&display=swap">
+  <link rel="stylesheet" href="https://fonts.font.im/css2?family=Rubik:wght@300..900&display=swap">
+  <link rel="stylesheet" href="https://fonts.font.im/css2?family=Fredoka:wght@600&display=swap">
+
+  <!-- 配置文件 -->
+  <script id="config" src="./config.js?v=20251126"></script>
+
+  <!-- Turnstile 验证 -->
+  <script>
+    const TurnstileIsEnabled = true;
+    if (TurnstileIsEnabled) {
+      const script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoaded';
+      script.async = true;
+      script.defer = true;
+      document.head.appendChild(script);
+
+      // 全局回调函数，当Turnstile加载完成时调用
+      window.onTurnstileLoaded = function() {
+        console.log('%c✅ Turnstile 已加载', 'color: #00ff00; font-weight: bold;');
+        // 触发自定义事件，通知应用Turnstile已准备就绪
+        window.dispatchEvent(new Event('turnstileReady'));
+      };
+    }
+  </script>
+
+  <meta name="version" content="0.0.0-f556f632">
+  <script src="./turnstile-unified.js?v=20251127_13"></script>
+  <script type="module" crossorigin src="./assets/index-BmrhBBvN.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/Bj4Zv0eJ.css">
+
+</head>
+
+<body>
+  <div id="app"></div>
+</body>
+</html>
